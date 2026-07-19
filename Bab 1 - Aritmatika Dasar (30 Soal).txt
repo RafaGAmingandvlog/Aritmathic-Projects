@@ -1,0 +1,39 @@
+Bab 1 - Aritmatika Dasar (30 Soal)
+Petunjuk: Untuk setiap soal, nantinya akan disediakan tiga solusi (Straightforward,
+Pythonic, dan Optimal). Dokumen ini hanya berisi kumpulan soal.
+
+Archive 1
+1. Buat program untuk menjumlahkan dua bilangan bulat.
+2. Buat program untuk mengurangkan dua bilangan.
+3. Buat program untuk mengalikan dua bilangan.
+4. Buat program untuk membagi dua bilangan dan menampilkan hasil desimal.
+5. Hitung sisa hasil bagi (modulo) dari dua bilangan.
+6. Hitung hasil pembagian bulat (floor division).
+7. Hitung nilai pangkat a^b.
+8. Hitung akar kuadrat suatu bilangan.
+9. Hitung nilai mutlak sebuah bilangan.
+10. Tukar nilai dua variabel tanpa variabel sementara.
+
+Archive 2
+11. Hitung rata-rata tiga bilangan.
+12. Hitung rata-rata N bilangan yang diinput pengguna.
+13. Konversi Celsius ke Fahrenheit.
+14. Konversi Fahrenheit ke Celsius.
+15. Konversi kilometer ke meter dan sentimeter.
+16. Hitung luas persegi.
+17. Hitung keliling persegi.
+18. Hitung luas persegi panjang.
+19. Hitung keliling persegi panjang.
+20. Hitung luas segitiga.
+
+Archive 3
+21. Hitung luas lingkaran.
+22. Hitung keliling lingkaran.
+23. Hitung volume kubus.
+24. Hitung volume balok.
+25. Hitung volume tabung.
+26. Hitung BMI berdasarkan berat dan tinggi badan.
+27. Hitung persentase diskon dan harga akhir.
+28. Hitung persentase kenaikan suatu nilai.
+29. Konversi total detik menjadi jam, menit, dan detik.
+30. Hitung jumlah digit dari sebuah bilangan bulat positif.
